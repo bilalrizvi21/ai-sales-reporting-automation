@@ -34,9 +34,7 @@ This project automates that process through an end-to-end workflow, reducing rep
 - Automated HTML report generation.
 - End-to-end email delivery without manually preparing the report.
 
-## Data Limitations
 
-The current implementation analyzes snapshot data without transaction dates. Consequently, it does not calculate time-based trends or growth rates. Profitability and margin analysis are also outside the scope of the available dataset.
 
 > **Note:** AI-generated findings are based on pre-calculated metrics and should be reviewed before being used for important business decisions.
 
